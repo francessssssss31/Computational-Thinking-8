@@ -27,4 +27,7 @@ print("\n\n")
                                                                                           
                                   
 print("Now it's your turn:")
-print("Find this line (line 30) in the welcome_to_ct8.py file, then change the message to say a fact about you.")                                  
+print("I do gymnastics {answer}")
+print("I've been to canada many times {answer}")
+print("I have less than 10 extended family members {answer}")
+                                 
